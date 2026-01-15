@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=250&section=header&text=David%20Costa&fontSize=90&animation=fadeIn" alt="Header" />
+  <img src="https://octodex.github.com/images/catstello.png" width="200" alt="Catstello Octocat">
 </p>
 
 <p align="center">
@@ -55,13 +55,7 @@ A fleet monitoring system built with a strong focus on Object-Oriented Programmi
 
 ---
 
-## 📊 GitHub Stats
-<p align="left">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=davidcosta12&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidcosta12&layout=compact&theme=tokyonight" />
-</p>
 
----
-<p align="center">
-  <i>"Building secure and efficient solutions for the next generation of software."</i>
-</p>
+
+
+
