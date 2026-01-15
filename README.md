@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TEU_LINK_AQUI">
+  <a href="https://www.linkedin.com/in/YOUR_LINK_HERE">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:1210712@isep.ipp.pt">
@@ -12,17 +12,17 @@
   <img src="https://komarev.com/ghpvc/?username=davidcosta12&color=blue&style=for-the-badge" alt="Views" />
 </p>
 
-# 👋 Olá, eu sou o David!
+# 👋 Hey there, I'm David!
 
-Sou estudante de **Engenharia Informática no ISEP** (Porto, Portugal). Sou um entusiasta por tecnologia, com um percurso focado em criar soluções seguras e escaláveis.
+I'm a **Software Engineering student at ISEP** (Porto, Portugal) and a technology enthusiast focused on building secure, efficient, and scalable solutions.
 
-### 🌍 Experiência Internacional
-- **Mobilidade Erasmus+:** Realizei um período de 6 meses em **Cluj-Napoca, Roménia**, uma experiência que me permitiu desenvolver competências interculturais e fluência em ambientes de trabalho internacionais.
+### 🌍 International Experience
+- **Erasmus+ Mobility:** Spent 6 months living and studying in **Cluj-Napoca, Romania**. This experience was key to developing my intercultural communication skills and adaptability in international environments.
 
-### 🛡️ Cibersegurança & Cloud
-Para além do desenvolvimento, foco-me na proteção de sistemas e gestão de dados:
-- **Cibersegurança:** Conhecimentos em **Mobile Security**, redes seguras e mitigação de vulnerabilidades.
-- **Cloud & Data:** Experiência inicial com **Microsoft Azure** (Azure Data Factory, ETL Pipelines) e **AWS Cognito**.
+### 🛡️ Cybersecurity & Cloud Focus
+Beyond core development, I am deeply interested in system protection and data orchestration:
+- **Cybersecurity:** Knowledge in **Mobile Security**, secure networking, and vulnerability mitigation.
+- **Cloud & Data:** Initial hands-on experience with **Microsoft Azure** (Azure Data Factory, ETL Pipelines) and **AWS Cognito**.
 
 ---
 
@@ -36,26 +36,26 @@ Para além do desenvolvimento, foco-me na proteção de sistemas e gestão de da
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Featured Projects
 
 ### 🏗️ [GreenSpace Management](https://github.com/davidcosta12/greenspace-management)
-Aplicação para gestão e manutenção de espaços verdes, focada na organização eficiente de tarefas e recursos.
-- **Tech:** `Java`, `SQL`, `Arquitetura de Software`
+An application designed for the management and maintenance of green spaces, focusing on efficient task organization and resource allocation.
+- **Tech:** `Java`, `SQL`, `Software Architecture`
 
 ### 🌐 [Network Configuration Lab](https://github.com/davidcosta12/network-configuration-lab)
-Laboratório de configuração de redes focado em protocolos de encaminhamento e segurança de infraestrutura.
-- **Tech:** `Cisco`, `Networking`, `Segurança de Redes`
+A comprehensive networking lab focused on routing protocols and infrastructure security measures.
+- **Tech:** `Cisco`, `Networking`, `Network Security`
 
 ### 🏭 [Industrial Control Platform](https://github.com/davidcosta12/industrial-control-platform)
-Plataforma para gestão industrial integrando lógica de baixo nível e bases de dados.
+A platform for industrial management that integrates low-level logic with robust database systems.
 - **Tech:** `Java`, `C`, `PL/SQL`, `Assembly`
 
 ### 🚁 [Drone Fleet Management](https://github.com/davidcosta12/drone-fleet-management)
-Sistema de monitorização de drones com foco em princípios de Programação Orientada a Objetos.
+A fleet monitoring system built with a strong focus on Object-Oriented Programming (OOP) principles.
 
 ---
 
-## 📊 Estatísticas
+## 📊 GitHub Stats
 <p align="left">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=davidcosta12&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidcosta12&layout=compact&theme=tokyonight" />
