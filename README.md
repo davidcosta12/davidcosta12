@@ -37,6 +37,9 @@ Beyond core development, I am deeply interested in system protection and data or
 ---
 
 ## 🚀 Featured Projects
+### ☁️ [Cloud Data Integration & Security](https://github.com/davidcosta12/CloudComputingProject)
+A cloud-native project focused on data orchestration and secure access management. It features automated ETL pipelines to process and structure data for analytical dashboards while ensuring a "security-by-default" architecture.
+- **Tech:** `Azure Data Factory`, `AWS Cognito`, `Cloud Computing`, `ETL`, `Cybersecurity`
 
 ### 🏗️ [GreenSpace Management](https://github.com/davidcosta12/greenspace-management)
 An application designed for the management and maintenance of green spaces, focusing on efficient task organization and resource allocation.
